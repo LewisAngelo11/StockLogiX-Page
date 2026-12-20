@@ -72,14 +72,6 @@ Registro de salidas de inventario.
 
 ---
 
-## API
-
-Este repositorio contiene únicamente la aplicación móvil.
-
-Las operaciones de autenticación, inventario y movimientos son gestionadas por una API REST independiente.
-
----
-
 ## Autor
 
 Luis Ángel Soto Gálvez
