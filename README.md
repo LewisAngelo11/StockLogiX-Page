@@ -37,6 +37,15 @@ link de la página demostrativa: https://stocklogix-page.nightowlstudio.workers.
 
 ## Pantallas Principales
 
+### Dashboard
+
+Visualización general de todo tu inventario
+
+- Total de existencias
+- Valor total de tu mercancia
+- Valor potencial de venta
+- Actividad reciente por periodo
+
 ### Inventario
 
 Visualización de refacciones mediante filtros:
