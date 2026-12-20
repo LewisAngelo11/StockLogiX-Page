@@ -35,38 +35,6 @@ link de la página demostrativa: https://stocklogix-page.nightowlstudio.workers.
 
 ---
 
-## Instalación
-
-### Clonar repositorio
-
-bash git clone https://github.com/usuario/StockLogiX-Mobile.git cd StockLogiX-Mobile 
-
-### Instalar dependencias
-
-bash npm install 
-
-### Configurar variables de entorno
-
-Crear un archivo .env en la raíz del proyecto:
-
-env EXPO_PUBLIC_API_URL=http://localhost:3000/api 
-
-> Es necesario contar con una instancia funcional de la API de StockLogiX para utilizar la aplicación.
-
-### Ejecutar proyecto
-
-bash npx expo start 
-
-### Ejecutar en iOS
-
-bash npx expo run:ios 
-
-### Ejecutar en Android
-
-bash npx expo run:android 
-
----
-
 ## Pantallas Principales
 
 ### Inventario
